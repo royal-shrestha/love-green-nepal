@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Noto Sans", sans-serif;
+}
+.container{
+    width: 1100px;
+    margin:auto;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+.flex{
+    display: flex;
+}
+.flex-direction{
+    flex-direction: column;
+}
+.justify-content-space-between{
+    justify-content: space-between;
+}
+.align-items{
+    align-items: center;
+}
+.gap{
+    gap: 15px;
+}
+.flex-grow{
+    flex-grow: 1;
+}
+.header{
+    background: #044404;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 8px 0px;
+    
+}
+.nav{
+    font-size: 14px;
+    font-weight: 600;
+    padding:17px 17px ;
+    background: #247C04;
+    color: white;
+
+}
+.gap-nav{
+    gap:30px;
+}
+.banner{
+    background: linear-gradient(#044404,#247C04);
+    padding:10px 0px;
+}
+.img-width{
+    width: 100%;
+    height: 500px;
+    box-shadow: 0 0 15px #32A04A;
+}
+.cover-margin{
+    margin-top: 80px;
+}
+h1{
+    font-size: 30px;
+    color: #044404;
+}
+.left-content p{
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 30px;
+}
+.left-content{
+    padding:10px ;
+    width: 1200px;
+}
+
+.right-content{
+    width: 300px;
+    background: white;
+    gap: 50px;
+}
+.padding-right-content{
+   padding: 20px 20px;
+}
+.recent-news{
+    background:#247C04;
+    color: white;
+}
+.recent-news img{
+    width: auto;
+}
+.right-content h2{
+    letter-spacing: 5px;
+    font-weight: 500;
+}
+.right-content p{
+    font-size: 14;
+    font-weight: 400;
+}
+.search-bar{
+    background: #247C04;
+}
+.search-bar input{
+    height: 40px;
+}
+.search-bar button{
+    border: none;
+    height: 40px;
+    padding: 0px 10px;
+    background: #F0F0F0;
+    color: rgb(107, 107, 107);
+}
+.categories{
+    background: #247C04;
+    color: white;
+    padding: 20px;
+}
+.categories h2{
+    padding: 10px 0px;
+}
+.categories-ul{
+    gap:10px;
+}
+.categories li{
+    font-size: 14px;
+    font-weight: 400;
+}
+.our-videos{
+    background: #247C04;
+    color: black;
+    padding: 20px 20px;
+    text-wrap: wrap;
+}
+
+
+
